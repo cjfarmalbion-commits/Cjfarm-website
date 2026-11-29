@@ -100,6 +100,12 @@
     .shop { background: white; }
     .shop .card img { width: 100%; border-radius: 10px; margin-bottom: 14px; }
     .shop .card .btn { margin-top: 12px; }
+    .shop-cat-nav { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 36px; }
+    .shop-cat-nav a { display: inline-block; padding: 9px 16px; border-radius: 30px; border: 2px solid var(--green); color: var(--green-dark); text-decoration: none; font-weight: 700; font-size: .95rem; }
+    .shop-cat-nav a:hover { background: var(--green); color: white; }
+    .shop-cat { color: var(--green); font-size: 1.5rem; margin: 36px 0 18px; text-align: center; }
+    .shop-cat:first-of-type { margin-top: 0; }
+    .coming-soon { text-align: center; color: #6b6b5e; font-style: italic; }
   </style>
 </head>
 <body>
@@ -197,6 +203,14 @@
   <div class="container">
     <h2 class="section-title">Shop CJ Farm</h2>
     <p class="section-intro">Handmade pieces, ready to ship. Pay securely with PayPal — cards, PayPal, Venmo, Pay Later and Apple Pay accepted.</p>
+    <div class="shop-cat-nav">
+      <a href="#cat-3d-prints">3D Prints</a>
+      <a href="#cat-soaps-lotions">Soaps &amp; Lotions</a>
+      <a href="#cat-candles-melts">Candles &amp; Melts</a>
+      <a href="#cat-resin">Resin Products</a>
+      <a href="#cat-other">Other</a>
+    </div>
+    <h3 class="shop-cat" id="cat-3d-prints">3D Prints</h3>
     <div class="cards">
       <div class="card">
         <img src="ornament.jpg" alt="White 3D-printed light-up Christmas ornament with a glowing winter cabin scene, trees and a snowman inside">
@@ -220,6 +234,14 @@
         <p><a class="btn btn-primary" href="/buy-gnome.html" target="_blank" rel="noopener">Buy Now — $8 with PayPal</a></p>
       </div>
     </div>
+    <h3 class="shop-cat" id="cat-soaps-lotions">Soaps &amp; Lotions</h3>
+    <p class="coming-soon">More handmade goodies coming soon — check back, or message us on Facebook for what's in the works.</p>
+    <h3 class="shop-cat" id="cat-candles-melts">Candles &amp; Melts</h3>
+    <p class="coming-soon">More handmade goodies coming soon — check back, or message us on Facebook for what's in the works.</p>
+    <h3 class="shop-cat" id="cat-resin">Resin Products</h3>
+    <p class="coming-soon">More handmade goodies coming soon — check back, or message us on Facebook for what's in the works.</p>
+    <h3 class="shop-cat" id="cat-other">Other</h3>
+    <p class="coming-soon">More handmade goodies coming soon — check back, or message us on Facebook for what's in the works.</p>
     <p class="small" style="text-align:center; margin-top:24px;">Custom / made-to-order pieces are not listed here yet — <a href="https://m.me/CJFarmOfficial" target="_blank" rel="noopener">message CJ Farm on Facebook</a> for a quote.</p>
   </div>
 </section>
