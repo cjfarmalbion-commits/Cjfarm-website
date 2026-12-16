@@ -423,7 +423,7 @@ function render(){var t=totals();$("cart-count").textContent=t.count;
 var ppRendered=false;
 function renderPayPal(t){var c=$("paypal-button-container");
  if(t.count===0){c.innerHTML="";ppRendered=false;return}
- if(PAYPAL_CLIENT_ID==="BAA_6bow3NuRHfbeMMg8pglvLS6tM4mNf85on5kgtIzAk6-6BX8WAmsyb57K1bwTaPuqrnjUcHaZ5nl1HI"){c.innerHTML="<p><em>Cart checkout coming soon — for now please use the Buy Now buttons, or message us on Facebook to combine items.</em></p>";return}
+ if(PAYPAL_CLIENT_ID.indexOf("REPLACE")===0){c.innerHTML="<p><em>Cart checkout coming soon — for now please use the Buy Now buttons, or message us on Facebook to combine items.</em></p>";return}
  if(ppRendered)return; ppRendered=true;
  var s=document.createElement("script");
  s.src="https://www.paypal.com/sdk/js?client-id="+PAYPAL_CLIENT_ID+"&currency=USD";
